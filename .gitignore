@@ -1,0 +1,24 @@
+# 忽略编译生成的中间文件
+debug/
+release/
+build-*/
+*.o
+*.obj
+*.moc
+*.ui
+*.qrc
+*.rc
+
+# 忽略可执行文件 
+*.exe
+*.dll
+
+# 忽略 Qt Creator 的本地用户配置 
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+*.autosave
+
+# 忽略临时文件
+.DS_Store
+Thumbs.db

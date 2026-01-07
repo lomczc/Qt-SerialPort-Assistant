@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-203dc82b2f68e6613c24.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lom_uart",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "lom_uart::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lom_uart-Debug-60d6f2d503f02643236b.json",
+					"name" : "lom_uart",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lom_uart_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lom_uart_autogen-Debug-31efa90a94d5e7ef4b3f.json",
+					"name" : "lom_uart_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lom_uart_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lom_uart_autogen_timestamp_deps-Debug-ab94ef8494ac223e1fee.json",
+					"name" : "lom_uart_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Qt/lom_uart/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "E:/Qt/lom_uart"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
